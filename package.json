@@ -5,9 +5,9 @@
   "description": "Playwright MCP setup for Claude Code on Mac Mini",
   "scripts": {
     "setup": "npx playwright install chromium",
-    "test:browser": "npx @playwright/mcp@latest"
+    "test:browser": "npx @playwright/mcp@0.0.28"
   },
   "devDependencies": {
-    "@playwright/mcp": "^0.0.28"
+    "@playwright/mcp": "0.0.28"
   }
 }
