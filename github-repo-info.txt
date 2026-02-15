@@ -1,0 +1,12 @@
+GitHub Repository
+Created: 2026-02-15T03:48:38.471Z
+
+Repository URL: https://github.com/playtest-gh-1771126450256/playwright-mcp-automation
+Git URL: https://github.com/playtest-gh-1771126450256/playwright-mcp-automation.git
+Name: playwright-mcp-automation
+Description: Automated browser testing with Playwright MCP - Optimized patterns for Proton Mail, GitHub, and universal web automation
+
+GitHub Account:
+Email: playtest-demo-2026@proton.me
+Username: playtest-gh-1771126450256
+Password: SecureGitHub2026!
